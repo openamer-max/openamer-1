@@ -221,3 +221,11 @@ English documentation.
 
 OpenAmer is licensed under [Apache-2.0](LICENSE). Inherited and third-party
 components retain their applicable licenses and attribution; see [NOTICE](NOTICE).
+
+---
+
+## Kontakt
+
+Fragen, Fehlerberichte, Sponsoring: **openamer-max@proton.me**
+
+Unterstützen: [PayPal](https://www.paypal.com/qrcodes/p2pqrc/BVZD4HRJ9G6YG) · [Website](https://openamer-max.github.io/)
